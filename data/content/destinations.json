@@ -1,5 +1,6 @@
 {
- "version": 1,
+ "version": 2,
+ "_regles": "Une information pratique n'est publiée qu'avec une source (titre + URL https) et une date de vérification (AAAA-MM-JJ). Un lien vers le site officiel n'est ajouté qu'après vérification de son URL.",
  "ordre": [
   "tour-eiffel",
   "chambord",
@@ -29,29 +30,18 @@
     "Critiquée par une partie des artistes de l’époque, elle n’était prévue que pour vingt ans. Son rôle dans les essais de télégraphie sans fil l’a sauvée, avant qu’elle ne devienne l’un des monuments les plus visités au monde.",
     "Haute d’environ 330 mètres antennes comprises, elle compte trois niveaux ouverts au public et un sommet d’où la vue embrasse tout Paris."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "Métro Bir-Hakeim (ligne 6), RER C Champ de Mars – Tour Eiffel."
-    ],
-    [
-     "Moment conseillé",
-     "Tôt le matin ou au coucher du soleil ; la tour scintille quelques minutes à chaque heure après la tombée de la nuit."
-    ],
-    [
-     "Durée",
-     "Deux à trois heures pour monter au sommet."
-    ],
-    [
-     "Réservation",
-     "Billets horodatés recommandés : consultez le site officiel pour les horaires et tarifs du jour."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "chambord",
     "etretat",
     "mont-saint-michel"
-   ]
+   ],
+   "site_officiel": {
+    "libelle": "La tour Eiffel — site officiel",
+    "url": "https://www.toureiffel.paris/fr",
+    "gestionnaire": "Société d’Exploitation de la Tour Eiffel (SETE)",
+    "verifie_le": "2026-12-12"
+   }
   },
   "chambord": {
    "name": "Château de Chambord",
@@ -71,29 +61,18 @@
     "Son célèbre escalier à double révolution, dont les deux volées s’enroulent sans jamais se croiser, est souvent rapproché des idées de Léonard de Vinci, invité du roi à Amboise.",
     "Sur les toits, une véritable « ville » de lucarnes, cheminées et lanternes compose la silhouette la plus reconnaissable de la Renaissance. Le domaine, ceint d’un mur, est le plus grand parc forestier clos d’Europe."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "À une quinzaine de kilomètres à l’est de Blois."
-    ],
-    [
-     "Moment conseillé",
-     "Le matin, quand la brume se lève sur le Cosson et les jardins."
-    ],
-    [
-     "Durée",
-     "Une demi-journée pour le château, les jardins à la française et le domaine."
-    ],
-    [
-     "À ne pas manquer",
-     "Les terrasses, au milieu de la forêt de cheminées."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "tour-eiffel",
     "mont-saint-michel",
     "etretat"
-   ]
+   ],
+   "site_officiel": {
+    "libelle": "Château de Chambord & Domaine — site officiel",
+    "url": "https://www.chambord.org/fr/",
+    "gestionnaire": "Domaine national de Chambord",
+    "verifie_le": "2026-12-12"
+   }
   },
   "etretat": {
    "name": "Falaises d’Étretat",
@@ -113,24 +92,7 @@
     "Courbet, Boudin puis Monet y ont peint la lumière changeante de la Manche ; Maurice Leblanc en a fait le décor de « L’Aiguille creuse », une aventure d’Arsène Lupin.",
     "Les sentiers des falaises offrent des points de vue spectaculaires, notamment depuis la chapelle Notre-Dame-de-la-Garde."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "Environ 30 km au nord du Havre par la côte."
-    ],
-    [
-     "Moment conseillé",
-     "En fin de journée, quand le soleil éclaire la craie."
-    ],
-    [
-     "Sécurité",
-     "Consultez les horaires des marées avant de longer le pied des falaises et restez à distance des bords."
-    ],
-    [
-     "Durée",
-     "Deux à trois heures pour les sentiers d’aval et d’amont."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "mont-saint-michel",
     "tour-eiffel",
@@ -155,29 +117,18 @@
     "Au XIIIe siècle, la « Merveille », ensemble gothique accroché au flanc nord du rocher, ajoute cloître et réfectoire. Prison sous la Révolution, l’abbaye est restaurée à partir de la fin du XIXe siècle ; sa flèche porte une statue dorée de saint Michel.",
     "Le Mont et sa baie sont inscrits au patrimoine mondial de l’UNESCO depuis 1979. Un pont-passerelle permet aujourd’hui à la mer d’entourer à nouveau le Mont lors des grandes marées."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "Parkings sur le continent, puis navettes gratuites ou marche (environ 2,5 km)."
-    ],
-    [
-     "Moment conseillé",
-     "Tôt le matin ou en soirée ; les grandes marées offrent un spectacle unique."
-    ],
-    [
-     "Sécurité",
-     "Ne traversez jamais la baie sans guide agréé : marées rapides et sables mouvants."
-    ],
-    [
-     "Durée",
-     "Une demi-journée pour le village et l’abbaye."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "etretat",
     "chambord",
     "tour-eiffel"
-   ]
+   ],
+   "site_officiel": {
+    "libelle": "Abbaye du Mont-Saint-Michel — site officiel",
+    "url": "https://www.abbaye-mont-saint-michel.fr/",
+    "gestionnaire": "Centre des monuments nationaux",
+    "verifie_le": "2026-12-12"
+   }
   },
   "gordes": {
    "name": "Gordes et le Luberon",
@@ -197,24 +148,7 @@
     "Tout près, l’abbaye cistercienne de Sénanque, fondée au XIIe siècle, se pare de lavande en été, tandis que le village des Bories témoigne de l’architecture rurale en pierre sèche.",
     "À quelques kilomètres, les anciennes carrières du Colorado provençal, à Rustrel, révèlent des falaises d’ocre aux couleurs flamboyantes."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "Environ 40 km à l’est d’Avignon."
-    ],
-    [
-     "Moment conseillé",
-     "Fin juin et juillet pour la floraison de la lavande, tôt le matin."
-    ],
-    [
-     "Durée",
-     "Une journée avec Sénanque, Roussillon et le Colorado provençal."
-    ],
-    [
-     "Bon à savoir",
-     "Les champs sont privés : admirez-les depuis les chemins."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "verdon",
     "annecy",
@@ -239,29 +173,18 @@
     "Exploré au début du XXe siècle par le spéléologue Édouard-Alfred Martel, le canyon est aujourd’hui au cœur du parc naturel régional du Verdon.",
     "La route des Crêtes, le Point Sublime et le lac de Sainte-Croix comptent parmi les sites les plus spectaculaires."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "Par Moustiers-Sainte-Marie ou Castellane."
-    ],
-    [
-     "Moment conseillé",
-     "Printemps et début d’automne, pour éviter l’affluence estivale."
-    ],
-    [
-     "Activités",
-     "Randonnée du sentier Blanc-Martel, canoë et pédalo depuis le lac de Sainte-Croix."
-    ],
-    [
-     "Sécurité",
-     "Le débit peut varier brusquement avec les lâchers des barrages : respectez la signalisation."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "gordes",
     "annecy",
     "mont-blanc"
-   ]
+   ],
+   "site_officiel": {
+    "libelle": "Parc naturel régional du Verdon — site officiel",
+    "url": "https://www.parcduverdon.fr/",
+    "gestionnaire": "Parc naturel régional du Verdon",
+    "verifie_le": "2026-12-12"
+   }
   },
   "annecy": {
    "name": "Lac d’Annecy",
@@ -281,24 +204,7 @@
     "Sur ses rives, la vieille ville d’Annecy, ses canaux et le Palais de l’Isle ont valu à la ville le surnom de « Venise des Alpes ».",
     "Villages lacustres comme Talloires ou Menthon-Saint-Bernard, piste cyclable et sommets alentour en font un point de départ idéal vers les Alpes."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "Gare d’Annecy ; environ 40 km au sud de Genève."
-    ],
-    [
-     "Moment conseillé",
-     "De mai à septembre pour la baignade et le vélo."
-    ],
-    [
-     "Activités",
-     "Tour du lac à vélo, croisière, parapente au col de la Forclaz."
-    ],
-    [
-     "Durée",
-     "Un à deux jours."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "mont-blanc",
     "gordes",
@@ -323,24 +229,7 @@
     "Le massif concentre aiguilles de granit, arêtes et grands glaciers comme la Mer de Glace, le plus grand glacier de France.",
     "Le téléphérique de l’Aiguille du Midi permet d’approcher la haute montagne sans être alpiniste et offre une vue saisissante sur le sommet."
    ],
-   "pratique": [
-    [
-     "Accès",
-     "Par Chamonix-Mont-Blanc (train ou route)."
-    ],
-    [
-     "Moment conseillé",
-     "Par temps clair, tôt le matin, en été comme en hiver."
-    ],
-    [
-     "Sécurité",
-     "L’ascension du sommet est réservée aux alpinistes expérimentés, accompagnés d’un guide de haute montagne."
-    ],
-    [
-     "À ne pas manquer",
-     "L’Aiguille du Midi et le train du Montenvers vers la Mer de Glace."
-    ]
-   ],
+   "pratique": [],
    "near": [
     "annecy",
     "gordes",

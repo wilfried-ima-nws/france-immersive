@@ -135,8 +135,10 @@ def suite(s, size):
     def t_copy():
         s.ctx.grant_permissions(['clipboard-read', 'clipboard-write'])
         E(s, "FI.goto('destinations', true)"); L = E(s, 'FI.layout()'); E(s, f"FI.scrollToY({L['max']})"); s.fast(60)
-        s.page.click('#copy-link', force=True); s.fast(10)
-        t = E(s, "document.querySelector('#toast').textContent"); assert 'copi' in t.lower(), f'message : {t!r}'
+        s.page.click('#copy-link', force=True)
+        for _ in range(30):   # l'écriture dans le presse-papiers est asynchrone
+            s.pump(1, real_ms=100); t = E(s, "document.querySelector('#toast').textContent")
+            if t: break; assert 'copi' in t.lower(), f'message : {t!r}'
         return t
     R.check('copier le lien', t_copy)
     def t_dialogs():

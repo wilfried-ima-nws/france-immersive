@@ -8,3 +8,11 @@
 - Reproductibilité vérifiée : deux captures successives de v1.0 sont identiques au pixel près, sauf l'accueil (0,13 %) et la carte (0,53 %, repères animés).
 - Les 42 tests fonctionnels passent sur v1.0 (ordinateur et mobile), sans erreur console.
 - Aucun fichier du site modifié.
+
+### Étape 2 — Contenus en données et retrait des informations pratiques (13 décembre 2026)
+
+- 2a : `js/content.js` ne contient plus de texte ; les contenus sont dans `data/content/chapters.json`, `regions.json` et `destinations.json`, préchargés par `index.html`. Contenus strictement identiques à v1.0 (comparaison profonde), 28 captures identiques.
+- 2b : les 33 informations pratiques non sourcées des 8 fiches sont retirées, ainsi que la mention « Indications générales ». Elles sont remplacées par : « Informations pratiques en cours de vérification. Consultez le site officiel du lieu. »
+- Liens vers le site officiel ajoutés seulement après vérification de l'adresse (12 décembre 2026) : tour Eiffel (SETE), Chambord (Domaine national), abbaye du Mont-Saint-Michel (Centre des monuments nationaux), Parc naturel régional du Verdon. Étretat, Gordes, Annecy et le Mont-Blanc n'ont pas de lien : leur gestionnaire officiel reste à choisir.
+- Nouveau `js/content/schema.js` : toute information pratique sans source (titre + URL https) ni date de vérification est refusée par `tests/validate_content.mjs` et n'est jamais affichée.
+- Textes des chapitres et des pages région inchangés ; seules les rubriques pratiques des fiches diffèrent de v1.0.

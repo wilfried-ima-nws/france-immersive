@@ -10,6 +10,7 @@ if [ ! -d "$REF_SRC" ]; then
 fi
 test "$(git -C "$REF_SRC" rev-parse HEAD)" = e9a494d90ff67d127c5cb0621f02a2c6cb61a010
 cd "$HERE"
+node validate_content.mjs
 [ -d "$OUT/ref" ] || python3 snapshots.py "$REF_SRC" "$OUT/ref" all
 python3 snapshots.py "$REPO" "$OUT/new" all
 python3 compare.py "$OUT/ref" "$OUT/new" 0.5 diff || echo "Écarts visuels : voir $OUT/new/diff_*.jpg"

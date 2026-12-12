@@ -43,7 +43,8 @@ class Site:
         self.page = self.ctx.new_page(); self.errors = []; self.responses = []
         self.page.on('pageerror', lambda e: self.errors.append('pageerror: ' + str(e)[:300]))
         self.page.on('console', lambda m: m.type == 'error' and not self._ignorable(m.text + ' ' + (m.location or {}).get('url', '')) and self.errors.append(m.text[:300]))
-        self.page.on('requestfailed', lambda r: not self._ignorable(r.url) and self.errors.append('requestfailed: ' + r.url))
+        # une vidéo lue par plages voit ses requêtes annulées par le navigateur : normal (ERR_ABORTED)
+        self.page.on('requestfailed', lambda r: not self._ignorable(r.url) and not (r.url.endswith('.mp4') and 'ABORTED' in (r.failure or '')) and self.errors.append('requestfailed: ' + r.url + ' ' + str(r.failure)))
         self.cdp = self.ctx.new_cdp_session(self.page); self.cdp.send('Animation.enable')
         self.cdp.send('Animation.setPlaybackRate', {'playbackRate': 1000})  # transitions CSS instantanées
         self.clock = clock; self.page.goto(url)

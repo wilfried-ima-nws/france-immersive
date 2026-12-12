@@ -344,6 +344,15 @@ function openRegionPage(id, e) {
   openOverlay(el, e);
 }
 
+// Informations pratiques : affichées seulement si sourcées et datées (voir js/content/schema.js)
+const esc = (t) => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const frDate = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+function practicalHTML(d) {
+  const site = d.site_officiel ? `<p class="pr-site"><a href="${esc(d.site_officiel.url)}" target="_blank" rel="noopener">${esc(d.site_officiel.libelle)}</a><br><span class="credit">${esc(d.site_officiel.gestionnaire)} · adresse vérifiée le ${frDate(d.site_officiel.verifie_le)}</span></p>` : '';
+  if (!d.pratique.length) return `<p class="pr-pending">Informations pratiques en cours de vérification. Consultez le site officiel du lieu.</p>${site}`;
+  return `<dl class="pr">${d.pratique.map(p => `<dt>${esc(p.libelle)}</dt><dd>${esc(p.texte)}<span class="credit">Source : <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.titre)}</a>, vérifié le ${frDate(p.verifie_le)}</span></dd>`).join('')}</dl>${site}`;
+}
+
 function openFiche(id, e) {
   const d = DESTS[id]; if (!d) return;
   const el = $('#fiche'), ch = chapterById[d.chapter];
@@ -362,8 +371,7 @@ function openFiche(id, e) {
       <div class="gallery">${d.imgs.map((n, i) => `<button data-img="${IMG(n)}" aria-label="${d.name}, image ${i + 1}" style="background-image:url(${IMG(n)}),url(${IMG(n, 1)})"></button>`).join('')}</div>
       <p class="credit">Images générées par IA à partir de la prévisualisation 3D du projet — illustrations, non des photographies.</p></section>
     <section class="fi-sec blk"><div class="fi-two"><div class="fi-reveal"><div class="eyebrow">Informations pratiques</div><h2>Préparer la visite</h2>
-      <dl class="pr">${d.pratique.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
-      <p class="credit">Indications générales : vérifiez horaires et conditions sur les sites officiels.</p></div>
+      ${practicalHTML(d)}</div>
       <div class="fi-reveal"><div class="eyebrow">Localisation</div><h2>Sur la carte</h2>${locatorSVG(d.lon, d.lat, d.name)}</div></div></section>
     <section class="fi-sec blk near fi-reveal"><div class="eyebrow">À proximité du voyage</div><h2>Destinations proches</h2><div class="grid">${near}</div></section>`;
   // glisser pour tourner
