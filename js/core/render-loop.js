@@ -52,4 +52,4 @@ function resize() {
   ctx.fmap && ctx.fmap.resize(innerWidth, innerHeight);
 }
 
-export { camera, canvas, fast, loop, ray, renderer, resize };
+export { camera, canvas, loop, ray, renderer, resize };

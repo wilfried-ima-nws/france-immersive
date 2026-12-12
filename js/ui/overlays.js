@@ -1,7 +1,6 @@
 // Pages superposées : fiches destinations, pages régions, visionneuse, cartes de destination.
 import { DESTS, DEST_ORDER } from '../content.js';
 import { locatorSVG } from '../geo.js';
-import { fast } from '../core/render-loop.js';
 import { $, $$, IMG, S, chapterById, ctx, regionById, regionImage } from '../core/state.js';
 import { closeMenu } from './menu.js';
 
@@ -14,14 +13,21 @@ function revealOnView(sel, stagger = 0, dy = 34) {
   }), { threshold: .12 });
   els.forEach(el => ob.observe(el));
 }
-function cardHTML(id) {
+function cardHTML(id, lazy = false) {
   const d = DESTS[id];
-  return `<button class="card" data-fiche="${id}" data-cursor aria-label="${d.name}"><div class="ph" style="background-image:url(${IMG(d.imgs[0])}),url(${IMG(d.imgs[0], 1)})"></div>
+  // lazy : seule la vignette floue (≈ 0,7 Ko) est chargée d'emblée ; l'image arrive à l'approche de la carte
+  const bg = lazy ? `url(${IMG(d.imgs[0], 1)})` : `url(${IMG(d.imgs[0])}),url(${IMG(d.imgs[0], 1)})`;
+  return `<button class="card" data-fiche="${id}" data-cursor aria-label="${d.name}"><div class="ph" style="background-image:${bg}"${lazy ? ` data-bg="url(${IMG(d.imgs[0])}),url(${IMG(d.imgs[0], 1)})"` : ''}></div>
     <span class="go">↗</span><div class="tx"><div class="k">${d.place}</div><h3>${d.name}</h3></div></button>`;
 }
 function buildDestGrid() {
   // destinations
-  $('#dest-grid').innerHTML = DEST_ORDER.map(id => cardHTML(id)).join('');
+  $('#dest-grid').innerHTML = DEST_ORDER.map(id => cardHTML(id, true)).join('');
+  // images de la grille chargées à moins d'environ un écran et demi de distance
+  const ob = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; ob.unobserve(e.target); e.target.style.backgroundImage = e.target.dataset.bg; delete e.target.dataset.bg;
+  }), { rootMargin: '150% 0px' });
+  $$('#dest-grid .ph[data-bg]').forEach(el => ob.observe(el));
 }
 function setOrigin(el, e) {
   const x = e && e.clientX ? e.clientX : innerWidth / 2, y = e && e.clientY ? e.clientY : innerHeight / 2;

@@ -5,6 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>France Immersive — Un voyage 3D à travers la France</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%23080B0E%22 stroke=%22%23C8A875%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-size=%2214%22 text-anchor=%22middle%22 fill=%22%23C8A875%22 font-family=%22serif%22%3EF%3C/text%3E%3C/svg%3E">
+<!-- monde 3D : téléchargement lancé dès la lecture de la page, sans attendre les scripts -->
+<link rel="preload" href="data/world.json" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="data/world_bin.b64.txt" as="fetch" crossorigin="anonymous">
+<!-- modules : déclarés tôt pour être téléchargés en parallèle (sinon chaque niveau d’import attend le précédent) -->
+<script type="importmap">{"imports":{"three":"./libs/three.module.min.js","three/addons/":"./libs/"}}</script>
+<link rel="modulepreload" href="js/main.js">
+<link rel="modulepreload" href="libs/three.module.min.js">
+<link rel="modulepreload" href="libs/Sky.js">
+<link rel="modulepreload" href="js/world3d.js">
+<link rel="modulepreload" href="js/mapfrance.js">
+<link rel="modulepreload" href="js/geo.js">
+<link rel="modulepreload" href="js/illus.js">
+<link rel="modulepreload" href="js/content.js">
+<link rel="modulepreload" href="js/content/schema.js">
+<link rel="modulepreload" href="js/core/state.js">
+<link rel="modulepreload" href="js/core/loader.js">
+<link rel="modulepreload" href="js/core/scroll.js">
+<link rel="modulepreload" href="js/core/render-loop.js">
+<link rel="modulepreload" href="js/core/camera-director.js">
+<link rel="modulepreload" href="js/ui/chapters.js">
+<link rel="modulepreload" href="js/ui/rail.js">
+<link rel="modulepreload" href="js/ui/cursor.js">
+<link rel="modulepreload" href="js/ui/menu.js">
+<link rel="modulepreload" href="js/ui/overlays.js">
+<link rel="modulepreload" href="js/ui/film.js">
+<link rel="modulepreload" href="js/ui/explorer.js">
+<link rel="modulepreload" href="js/ui/picking.js">
 <link rel="preload" href="data/content/chapters.json" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="data/content/regions.json" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="data/content/destinations.json" as="fetch" crossorigin="anonymous">
@@ -390,7 +417,7 @@ body.reduced #veil{transition:opacity .4s!important}
       <div class="film-head"><div class="eyebrow">Séquence cinématographique</div><h2>Dix-huit secondes de France</h2></div>
       <div class="film-frame" id="film-frame">
         <div class="poster" style="background-image:url(media/img/paris_aube_lq.jpg)"></div>
-        <video id="film-video" muted playsinline preload="none" poster="media/img/paris_aube.jpg" aria-label="Film : voyage aérien de Paris au Mont-Blanc"></video>
+        <video id="film-video" muted playsinline preload="none" data-poster="media/img/paris_aube.jpg" aria-label="Film : voyage aérien de Paris au Mont-Blanc"></video>
       </div>
       <div class="film-time" id="film-time">00:00 / 00:18</div>
       <p class="film-note">Défilez vers le bas pour avancer, vers le haut pour revenir. Images générées par IA à partir de notre prévisualisation 3D.</p>
@@ -483,7 +510,6 @@ body.reduced #veil{transition:opacity .4s!important}
 <script src="libs/gsap.min.js"></script>
 <script src="libs/ScrollTrigger.min.js"></script>
 <script src="libs/lenis.min.js"></script>
-<script type="importmap">{"imports":{"three":"./libs/three.module.min.js","three/addons/":"./libs/"}}</script>
 <script type="module" src="js/main.js"></script>
 </body>
 </html>

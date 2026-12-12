@@ -9,7 +9,7 @@ function buildFilmHud() {
 let filmTarget = 0;
 function setupFilm() {
   const v = $('#film-video'), frame = $('#film-frame');
-  const load = () => { if (v.src) return; v.src = isMobile ? 'media/voyage_mobile.mp4' : 'media/voyage.mp4'; v.preload = 'auto'; v.load(); };
+  const load = () => { if (v.src) return; v.poster = v.dataset.poster; v.src = isMobile ? 'media/voyage_mobile.mp4' : 'media/voyage.mp4'; v.preload = 'auto'; v.load(); };
   v.addEventListener('loadeddata', () => frame.classList.add('ready'));
   ScrollTrigger.create({ trigger: '#film', start: 'top 180%', onEnter: load, onEnterBack: load });
   ScrollTrigger.create({ trigger: '#film', start: 'top top', end: 'bottom bottom', onUpdate: st => { filmTarget = st.progress; } });

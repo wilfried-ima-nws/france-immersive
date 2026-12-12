@@ -17,3 +17,5 @@ python3 compare.py "$OUT/ref" "$OUT/new" 0.5 diff || echo "Écarts visuels : voi
 python3 functional.py "$REPO" "$OUT/functional.json" all
 [ -f "$OUT/weight_ref.json" ] || python3 weight.py "$REF_SRC" "$OUT/weight_ref.json"
 python3 weight.py "$REPO" "$OUT/weight_new.json"
+[ -f "$OUT/load_ref.json" ] || python3 loadtime.py "$REF_SRC" "$OUT/load_ref.json" 3
+python3 loadtime.py "$REPO" "$OUT/load_new.json" 3

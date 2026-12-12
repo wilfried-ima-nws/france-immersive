@@ -19,7 +19,20 @@
 
 ### Étape 3 — Découpage de `app.js` (13 décembre 2026)
 
-- `js/app.js` (559 lignes) est remplacé par `js/main.js` et 13 modules dans `js/core/` et `js/ui/`, chacun sous 100 lignes.
+- `js/app.js` (559 lignes) est remplacé par `js/main.js` et 13 modules dans `js/core/` et `js/ui/`, chacun sous 110 lignes.
 - Le code est déplacé, pas réécrit : les seuls changements sont les imports/exports, l'accès aux variables partagées via `ctx` (`core/state.js`), et deux blocs de la boucle de rendu devenus des fonctions (`updateCursor`, `updateHero`), appelés au même moment.
 - Le découpage a été produit par un outil d'analyse syntaxique (acorn) en une passe, puis vérifié : aucun identifiant non résolu, ordre d'initialisation de `buildUI` et de la boucle conservé.
 - Tests : 42/42, 28 captures identiques à v1.0 (y compris le mode sans animation au chargement).
+
+### Étape 4 — Monde 3D en binaire : non retenu (13 décembre 2026)
+
+- Mesure : compressé, le base64 actuel fait 2,33 Mo ; le binaire ferait 2,25 Mo si GitHub Pages le compresse, 4,46 Mo sinon. Gain au mieux de 3 % pour un risque de +2,1 Mo : le format actuel est conservé (voir `docs/MESURES.md`).
+
+### Étape 5 — Optimisations mesurées (13 décembre 2026)
+
+- Découpage de l'étape 3 : ralentissement mesuré de 0,2 à 0,3 s (chaîne d'imports). Corrigé : carte d'imports et `modulepreload` de tous les modules dans `<head>`.
+- Préchargement du monde 3D (`world.json` et `world_bin.b64.txt`) dès la lecture de la page : gain de 0,2 à 0,3 s, mobile compris, sans octet supplémentaire. Retenu.
+- Images de la grille des destinations et affiche du film chargées à l'approche de leur section (vignette floue immédiate) : 0,43 Mo de moins avant la première image 3D. Rendu final identique (captures de la grille et du film à 0,000 %).
+- Résultat : 3,05 → 2,62 Mo avant la première image 3D (−14 %) ; fermeture de l'écran de chargement plus rapide de 0,3 à 0,5 s selon le profil.
+- Non fait, faute de pouvoir le mesurer sans carte graphique : allocations dans la boucle de rendu, libération mémoire des fiches. Reporté aux mesures sur appareils.
+- Tests : 42/42, 28 captures identiques.

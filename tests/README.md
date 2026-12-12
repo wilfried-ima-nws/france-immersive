@@ -17,6 +17,7 @@ Le script compare la copie de travail à la version de référence `v1.0-vitrine
 | `functional.py` | 21 tests par vraies interactions (clics, clavier, souris) sur ordinateur et mobile, plus export des textes |
 | `weight.py` | Octets réellement transférés (gzip compris) jusqu'à la première image 3D et après le parcours complet |
 | `validate_content.mjs` | Contrôle des contenus (`node tests/validate_content.mjs`) : aucune information pratique sans source ni date |
+| `loadtime.py` | Temps jusqu'à la première image 3D sous réseau 4G et 3G simulé, 3 passages, médiane |
 | `sheet.py` | Planche contact d'une série de captures |
 
 Limites : Chromium seul, rendu logiciel (sans carte graphique). Les performances, Safari iOS, Android et le tactile réel se vérifient sur appareils (voir `docs/MESURES.md`).
