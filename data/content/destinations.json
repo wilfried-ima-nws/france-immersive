@@ -1,0 +1,351 @@
+{
+ "version": 1,
+ "ordre": [
+  "tour-eiffel",
+  "chambord",
+  "etretat",
+  "mont-saint-michel",
+  "gordes",
+  "verdon",
+  "annecy",
+  "mont-blanc"
+ ],
+ "destinations": {
+  "tour-eiffel": {
+   "name": "Tour Eiffel",
+   "place": "Paris, Île-de-France",
+   "region": "idf",
+   "lon": 2.2945,
+   "lat": 48.8584,
+   "imgs": [
+    "paris",
+    "paris_aube",
+    "seine"
+   ],
+   "chapter": "paris",
+   "lead": "La « Dame de fer » domine le Champ-de-Mars depuis 1889. Élevée pour l’Exposition universelle, elle est devenue le symbole de Paris et de la France.",
+   "histoire": [
+    "Construite entre 1887 et 1889 par l’entreprise de Gustave Eiffel, sur les plans de Maurice Koechlin et Émile Nouguier, la tour devait célébrer le centenaire de la Révolution lors de l’Exposition universelle.",
+    "Critiquée par une partie des artistes de l’époque, elle n’était prévue que pour vingt ans. Son rôle dans les essais de télégraphie sans fil l’a sauvée, avant qu’elle ne devienne l’un des monuments les plus visités au monde.",
+    "Haute d’environ 330 mètres antennes comprises, elle compte trois niveaux ouverts au public et un sommet d’où la vue embrasse tout Paris."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "Métro Bir-Hakeim (ligne 6), RER C Champ de Mars – Tour Eiffel."
+    ],
+    [
+     "Moment conseillé",
+     "Tôt le matin ou au coucher du soleil ; la tour scintille quelques minutes à chaque heure après la tombée de la nuit."
+    ],
+    [
+     "Durée",
+     "Deux à trois heures pour monter au sommet."
+    ],
+    [
+     "Réservation",
+     "Billets horodatés recommandés : consultez le site officiel pour les horaires et tarifs du jour."
+    ]
+   ],
+   "near": [
+    "chambord",
+    "etretat",
+    "mont-saint-michel"
+   ]
+  },
+  "chambord": {
+   "name": "Château de Chambord",
+   "place": "Loir-et-Cher, Centre-Val de Loire",
+   "region": "cvl",
+   "lon": 1.517,
+   "lat": 47.616,
+   "imgs": [
+    "chambord",
+    "loire",
+    "allee"
+   ],
+   "chapter": "loire",
+   "lead": "Le plus vaste des châteaux de la Loire, chef-d’œuvre de la Renaissance française voulu par François Ier.",
+   "histoire": [
+    "Commencé en 1519 sous François Ier, Chambord n’était pas une résidence permanente mais un manifeste du pouvoir royal, au cœur d’une forêt giboyeuse.",
+    "Son célèbre escalier à double révolution, dont les deux volées s’enroulent sans jamais se croiser, est souvent rapproché des idées de Léonard de Vinci, invité du roi à Amboise.",
+    "Sur les toits, une véritable « ville » de lucarnes, cheminées et lanternes compose la silhouette la plus reconnaissable de la Renaissance. Le domaine, ceint d’un mur, est le plus grand parc forestier clos d’Europe."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "À une quinzaine de kilomètres à l’est de Blois."
+    ],
+    [
+     "Moment conseillé",
+     "Le matin, quand la brume se lève sur le Cosson et les jardins."
+    ],
+    [
+     "Durée",
+     "Une demi-journée pour le château, les jardins à la française et le domaine."
+    ],
+    [
+     "À ne pas manquer",
+     "Les terrasses, au milieu de la forêt de cheminées."
+    ]
+   ],
+   "near": [
+    "tour-eiffel",
+    "mont-saint-michel",
+    "etretat"
+   ]
+  },
+  "etretat": {
+   "name": "Falaises d’Étretat",
+   "place": "Seine-Maritime, Normandie",
+   "region": "nor",
+   "lon": 0.204,
+   "lat": 49.707,
+   "imgs": [
+    "etretat",
+    "etretat_arche",
+    "nuages"
+   ],
+   "chapter": "normandie",
+   "lead": "Arches de craie, aiguille dressée face à la mer : les falaises de la Côte d’Albâtre sont l’un des paysages littoraux les plus célèbres de France.",
+   "histoire": [
+    "Sculptées par la mer dans la craie, la Porte d’Aval, la Manneporte et la Porte d’Amont encadrent une plage de galets que fréquentaient déjà les pêcheurs et les peintres au XIXe siècle.",
+    "Courbet, Boudin puis Monet y ont peint la lumière changeante de la Manche ; Maurice Leblanc en a fait le décor de « L’Aiguille creuse », une aventure d’Arsène Lupin.",
+    "Les sentiers des falaises offrent des points de vue spectaculaires, notamment depuis la chapelle Notre-Dame-de-la-Garde."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "Environ 30 km au nord du Havre par la côte."
+    ],
+    [
+     "Moment conseillé",
+     "En fin de journée, quand le soleil éclaire la craie."
+    ],
+    [
+     "Sécurité",
+     "Consultez les horaires des marées avant de longer le pied des falaises et restez à distance des bords."
+    ],
+    [
+     "Durée",
+     "Deux à trois heures pour les sentiers d’aval et d’amont."
+    ]
+   ],
+   "near": [
+    "mont-saint-michel",
+    "tour-eiffel",
+    "chambord"
+   ]
+  },
+  "mont-saint-michel": {
+   "name": "Mont-Saint-Michel",
+   "place": "Manche, Normandie",
+   "region": "nor",
+   "lon": -1.511,
+   "lat": 48.636,
+   "imgs": [
+    "msm",
+    "msm_aube",
+    "etretat"
+   ],
+   "chapter": "normandie",
+   "lead": "Merveille de l’Occident, l’abbaye se dresse sur son rocher au milieu d’une baie où se produisent parmi les plus fortes marées d’Europe.",
+   "histoire": [
+    "Selon la tradition, l’évêque d’Avranches Aubert y fonde un premier sanctuaire dédié à l’archange saint Michel au début du VIIIe siècle. Une communauté bénédictine s’y installe au Xe siècle.",
+    "Au XIIIe siècle, la « Merveille », ensemble gothique accroché au flanc nord du rocher, ajoute cloître et réfectoire. Prison sous la Révolution, l’abbaye est restaurée à partir de la fin du XIXe siècle ; sa flèche porte une statue dorée de saint Michel.",
+    "Le Mont et sa baie sont inscrits au patrimoine mondial de l’UNESCO depuis 1979. Un pont-passerelle permet aujourd’hui à la mer d’entourer à nouveau le Mont lors des grandes marées."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "Parkings sur le continent, puis navettes gratuites ou marche (environ 2,5 km)."
+    ],
+    [
+     "Moment conseillé",
+     "Tôt le matin ou en soirée ; les grandes marées offrent un spectacle unique."
+    ],
+    [
+     "Sécurité",
+     "Ne traversez jamais la baie sans guide agréé : marées rapides et sables mouvants."
+    ],
+    [
+     "Durée",
+     "Une demi-journée pour le village et l’abbaye."
+    ]
+   ],
+   "near": [
+    "etretat",
+    "chambord",
+    "tour-eiffel"
+   ]
+  },
+  "gordes": {
+   "name": "Gordes et le Luberon",
+   "place": "Vaucluse, Provence-Alpes-Côte d’Azur",
+   "region": "paca",
+   "lon": 5.2,
+   "lat": 43.911,
+   "imgs": [
+    "gordes",
+    "lavande",
+    "verdon"
+   ],
+   "chapter": "provence",
+   "lead": "Village perché aux maisons de pierre sèche, Gordes veille sur les champs de lavande du Luberon.",
+   "histoire": [
+    "Étagé autour de son château Renaissance, Gordes s’enroule au sommet d’une colline face aux monts du Vaucluse. Ses ruelles calades et ses maisons de pierre dorée en font l’un des villages les plus photographiés de Provence.",
+    "Tout près, l’abbaye cistercienne de Sénanque, fondée au XIIe siècle, se pare de lavande en été, tandis que le village des Bories témoigne de l’architecture rurale en pierre sèche.",
+    "À quelques kilomètres, les anciennes carrières du Colorado provençal, à Rustrel, révèlent des falaises d’ocre aux couleurs flamboyantes."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "Environ 40 km à l’est d’Avignon."
+    ],
+    [
+     "Moment conseillé",
+     "Fin juin et juillet pour la floraison de la lavande, tôt le matin."
+    ],
+    [
+     "Durée",
+     "Une journée avec Sénanque, Roussillon et le Colorado provençal."
+    ],
+    [
+     "Bon à savoir",
+     "Les champs sont privés : admirez-les depuis les chemins."
+    ]
+   ],
+   "near": [
+    "verdon",
+    "annecy",
+    "mont-blanc"
+   ]
+  },
+  "verdon": {
+   "name": "Gorges du Verdon",
+   "place": "Alpes-de-Haute-Provence et Var",
+   "region": "paca",
+   "lon": 6.33,
+   "lat": 43.76,
+   "imgs": [
+    "verdon",
+    "lavande",
+    "gordes"
+   ],
+   "chapter": "provence",
+   "lead": "L’un des plus grands canyons d’Europe, creusé dans le calcaire par une rivière aux eaux turquoise.",
+   "histoire": [
+    "Sur une vingtaine de kilomètres, le Verdon a entaillé le plateau calcaire jusqu’à plusieurs centaines de mètres de profondeur, formant des falaises vertigineuses prisées des grimpeurs.",
+    "Exploré au début du XXe siècle par le spéléologue Édouard-Alfred Martel, le canyon est aujourd’hui au cœur du parc naturel régional du Verdon.",
+    "La route des Crêtes, le Point Sublime et le lac de Sainte-Croix comptent parmi les sites les plus spectaculaires."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "Par Moustiers-Sainte-Marie ou Castellane."
+    ],
+    [
+     "Moment conseillé",
+     "Printemps et début d’automne, pour éviter l’affluence estivale."
+    ],
+    [
+     "Activités",
+     "Randonnée du sentier Blanc-Martel, canoë et pédalo depuis le lac de Sainte-Croix."
+    ],
+    [
+     "Sécurité",
+     "Le débit peut varier brusquement avec les lâchers des barrages : respectez la signalisation."
+    ]
+   ],
+   "near": [
+    "gordes",
+    "annecy",
+    "mont-blanc"
+   ]
+  },
+  "annecy": {
+   "name": "Lac d’Annecy",
+   "place": "Haute-Savoie, Auvergne-Rhône-Alpes",
+   "region": "ara",
+   "lon": 6.17,
+   "lat": 45.85,
+   "imgs": [
+    "annecy",
+    "alpes",
+    "montblanc"
+   ],
+   "chapter": "alpes",
+   "lead": "Encadré de montagnes, le lac d’Annecy est réputé pour la pureté et la couleur de ses eaux.",
+   "histoire": [
+    "Hérité du retrait des glaciers, le lac s’étire entre les massifs des Bornes et des Bauges. Il est souvent cité parmi les lacs les plus purs d’Europe, grâce à un réseau d’assainissement mis en place dès les années 1960.",
+    "Sur ses rives, la vieille ville d’Annecy, ses canaux et le Palais de l’Isle ont valu à la ville le surnom de « Venise des Alpes ».",
+    "Villages lacustres comme Talloires ou Menthon-Saint-Bernard, piste cyclable et sommets alentour en font un point de départ idéal vers les Alpes."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "Gare d’Annecy ; environ 40 km au sud de Genève."
+    ],
+    [
+     "Moment conseillé",
+     "De mai à septembre pour la baignade et le vélo."
+    ],
+    [
+     "Activités",
+     "Tour du lac à vélo, croisière, parapente au col de la Forclaz."
+    ],
+    [
+     "Durée",
+     "Un à deux jours."
+    ]
+   ],
+   "near": [
+    "mont-blanc",
+    "gordes",
+    "verdon"
+   ]
+  },
+  "mont-blanc": {
+   "name": "Massif du Mont-Blanc",
+   "place": "Haute-Savoie, Auvergne-Rhône-Alpes",
+   "region": "ara",
+   "lon": 6.865,
+   "lat": 45.833,
+   "imgs": [
+    "montblanc",
+    "montblanc_aube",
+    "nuages"
+   ],
+   "chapter": "alpes",
+   "lead": "Plus haut sommet d’Europe occidentale, le Mont-Blanc culmine à environ 4 805 mètres au-dessus de Chamonix.",
+   "histoire": [
+    "La première ascension du sommet, le 8 août 1786, par Jacques Balmat et Michel-Gabriel Paccard, marque la naissance de l’alpinisme moderne.",
+    "Le massif concentre aiguilles de granit, arêtes et grands glaciers comme la Mer de Glace, le plus grand glacier de France.",
+    "Le téléphérique de l’Aiguille du Midi permet d’approcher la haute montagne sans être alpiniste et offre une vue saisissante sur le sommet."
+   ],
+   "pratique": [
+    [
+     "Accès",
+     "Par Chamonix-Mont-Blanc (train ou route)."
+    ],
+    [
+     "Moment conseillé",
+     "Par temps clair, tôt le matin, en été comme en hiver."
+    ],
+    [
+     "Sécurité",
+     "L’ascension du sommet est réservée aux alpinistes expérimentés, accompagnés d’un guide de haute montagne."
+    ],
+    [
+     "À ne pas manquer",
+     "L’Aiguille du Midi et le train du Montenvers vers la Mer de Glace."
+    ]
+   ],
+   "near": [
+    "annecy",
+    "gordes",
+    "verdon"
+   ]
+  }
+ }
+}
