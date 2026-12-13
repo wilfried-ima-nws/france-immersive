@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "regions": [
+  {
+   "id": "idf",
+   "name": "Paris et l’Île-de-France",
+   "short": "Île-de-France",
+   "lon": 2.35,
+   "lat": 48.86,
+   "chapter": "paris",
+   "img": "paris",
+   "intro": "Capitale des arts et de la gastronomie, Paris se découvre au fil de la Seine, de ses ponts et de ses quartiers. Autour, l’Île-de-France offre châteaux royaux, forêts et villages de caractère.",
+   "monuments": [
+    "Tour Eiffel",
+    "Cathédrale Notre-Dame de Paris",
+    "Château de Versailles"
+   ],
+   "paysages": [
+    "Les rives de la Seine, inscrites au patrimoine mondial",
+    "La forêt de Fontainebleau et ses rochers",
+    "Les jardins du Luxembourg et des Tuileries"
+   ],
+   "lieux": [
+    "Montmartre et le Sacré-Cœur",
+    "Le musée du Louvre",
+    "Versailles",
+    "La cité médiévale de Provins"
+   ],
+   "dests": [
+    "tour-eiffel"
+   ]
+  },
+  {
+   "id": "nor",
+   "name": "Normandie",
+   "short": "Normandie",
+   "lon": -0.4,
+   "lat": 49.1,
+   "chapter": "normandie",
+   "img": "msm",
+   "intro": "Terre de falaises, de bocage et de lumière qui a inspiré les impressionnistes. De la Côte d’Albâtre à la baie du Mont-Saint-Michel, la mer façonne chaque paysage.",
+   "monuments": [
+    "Mont-Saint-Michel",
+    "Cathédrale Notre-Dame de Rouen",
+    "Abbaye de Jumièges"
+   ],
+   "paysages": [
+    "Les falaises d’Étretat",
+    "Les plages du Débarquement",
+    "Le bocage du Pays d’Auge"
+   ],
+   "lieux": [
+    "Honfleur",
+    "Giverny et la maison de Claude Monet",
+    "Bayeux et sa tapisserie",
+    "Étretat"
+   ],
+   "dests": [
+    "etretat",
+    "mont-saint-michel"
+   ]
+  },
+  {
+   "id": "bre",
+   "name": "Bretagne",
+   "short": "Bretagne",
+   "lon": -3,
+   "lat": 48.1,
+   "illu": "bretagne",
+   "intro": "Une péninsule tournée vers l’océan : caps battus par le vent, ports de pêche, mégalithes et villes fortifiées. La Bretagne cultive une identité forte, entre terre et mer.",
+   "monuments": [
+    "Remparts de Saint-Malo",
+    "Alignements de Carnac",
+    "Fort La Latte"
+   ],
+   "paysages": [
+    "La Côte de Granit Rose",
+    "La pointe du Raz",
+    "Le golfe du Morbihan"
+   ],
+   "lieux": [
+    "Locronan",
+    "Belle-Île-en-Mer",
+    "Dinan",
+    "Quimper"
+   ],
+   "dests": []
+  },
+  {
+   "id": "hdf",
+   "name": "Hauts-de-France",
+   "short": "Hauts-de-France",
+   "lon": 2.8,
+   "lat": 50,
+   "illu": "hdf",
+   "intro": "Des caps de la Côte d’Opale aux grandes cathédrales gothiques, une région de lumière du Nord, de beffrois et de vastes baies peuplées d’oiseaux.",
+   "monuments": [
+    "Cathédrale Notre-Dame d’Amiens",
+    "Les beffrois, inscrits au patrimoine mondial",
+    "Château de Chantilly"
+   ],
+   "paysages": [
+    "Les caps Blanc-Nez et Gris-Nez",
+    "La baie de Somme",
+    "Les hortillonnages d’Amiens"
+   ],
+   "lieux": [
+    "Lille",
+    "Arras",
+    "Amiens",
+    "Chantilly"
+   ],
+   "dests": []
+  },
+  {
+   "id": "ge",
+   "name": "Grand Est",
+   "short": "Grand Est",
+   "lon": 5.6,
+   "lat": 48.7,
+   "illu": "grandest",
+   "intro": "Coteaux de Champagne, villages alsaciens à colombages, massif des Vosges : le Grand Est mêle grandes cités d’art et routes des vins.",
+   "monuments": [
+    "Cathédrale de Strasbourg",
+    "Place Stanislas à Nancy",
+    "Cathédrale Notre-Dame de Reims"
+   ],
+   "paysages": [
+    "Les coteaux, maisons et caves de Champagne",
+    "La route des vins d’Alsace",
+    "Le massif des Vosges"
+   ],
+   "lieux": [
+    "Colmar",
+    "La Petite France à Strasbourg",
+    "Riquewihr",
+    "Château du Haut-Kœnigsbourg"
+   ],
+   "dests": []
+  },
+  {
+   "id": "bfc",
+   "name": "Bourgogne-Franche-Comté",
+   "short": "Bourgogne-F.-C.",
+   "lon": 5,
+   "lat": 47.2,
+   "illu": "bourgogne",
+   "intro": "Les Climats du vignoble bourguignon, les abbayes romanes et les lacs du Jura composent une région de terroirs et de patrimoine.",
+   "monuments": [
+    "Hospices de Beaune",
+    "Basilique de Vézelay",
+    "Saline royale d’Arc-et-Senans"
+   ],
+   "paysages": [
+    "Les Climats du vignoble de Bourgogne",
+    "Les cascades du Hérisson dans le Jura",
+    "La vallée du Doubs"
+   ],
+   "lieux": [
+    "Dijon",
+    "Beaune",
+    "Besançon et sa citadelle",
+    "Vézelay"
+   ],
+   "dests": []
+  },
+  {
+   "id": "cvl",
+   "name": "Centre-Val de Loire",
+   "short": "Val de Loire",
+   "lon": 1.7,
+   "lat": 47.5,
+   "chapter": "loire",
+   "img": "chambord",
+   "intro": "Le Val de Loire, inscrit au patrimoine mondial, aligne châteaux de la Renaissance, jardins et coteaux le long du dernier grand fleuve sauvage de France.",
+   "monuments": [
+    "Château de Chambord",
+    "Château de Chenonceau",
+    "Cathédrale de Chartres"
+   ],
+   "paysages": [
+    "Le Val de Loire entre Sully-sur-Loire et Chalonnes",
+    "Les étangs de Sologne",
+    "Le bocage du Berry"
+   ],
+   "lieux": [
+    "Amboise",
+    "Blois",
+    "Tours",
+    "Bourges"
+   ],
+   "dests": [
+    "chambord"
+   ]
+  },
+  {
+   "id": "naq",
+   "name": "Nouvelle-Aquitaine",
+   "short": "Nouvelle-Aquitaine",
+   "lon": 0.2,
+   "lat": 45.2,
+   "illu": "aquitaine",
+   "intro": "De la dune du Pilat aux vignobles du Bordelais, de la côte basque aux grottes ornées du Périgord, la plus vaste région de France.",
+   "monuments": [
+    "Place de la Bourse et miroir d’eau à Bordeaux",
+    "Lascaux IV, centre de l’art pariétal",
+    "Cité de Saint-Émilion"
+   ],
+   "paysages": [
+    "La dune du Pilat, la plus haute d’Europe",
+    "Le bassin d’Arcachon",
+    "La vallée de la Dordogne"
+   ],
+   "lieux": [
+    "Biarritz",
+    "Sarlat-la-Canéda",
+    "La Rochelle",
+    "Saint-Émilion"
+   ],
+   "dests": []
+  },
+  {
+   "id": "occ",
+   "name": "Occitanie",
+   "short": "Occitanie",
+   "lon": 2.2,
+   "lat": 43.7,
+   "illu": "occitanie",
+   "intro": "Cités médiévales, ouvrages d’art et cirques pyrénéens : l’Occitanie relie la Méditerranée à l’Atlantique par le canal du Midi.",
+   "monuments": [
+    "Cité de Carcassonne",
+    "Pont du Gard",
+    "Viaduc de Millau"
+   ],
+   "paysages": [
+    "Le cirque de Gavarnie",
+    "Les gorges du Tarn",
+    "Le canal du Midi"
+   ],
+   "lieux": [
+    "Toulouse",
+    "Rocamadour",
+    "Collioure",
+    "Albi"
+   ],
+   "dests": []
+  },
+  {
+   "id": "ara",
+   "name": "Auvergne-Rhône-Alpes",
+   "short": "Auvergne-Rhône-Alpes",
+   "lon": 4.6,
+   "lat": 45.5,
+   "chapter": "alpes",
+   "img": "montblanc",
+   "intro": "Volcans d’Auvergne, lacs alpins et plus hauts sommets d’Europe occidentale : une région de reliefs spectaculaires et de grandes villes vivantes comme Lyon.",
+   "monuments": [
+    "Massif du Mont-Blanc",
+    "Vieux-Lyon et basilique de Fourvière",
+    "Cathédrale du Puy-en-Velay"
+   ],
+   "paysages": [
+    "Le lac d’Annecy",
+    "La chaîne des Puys",
+    "Les gorges de l’Ardèche et le Pont d’Arc"
+   ],
+   "lieux": [
+    "Annecy",
+    "Chamonix",
+    "Lyon",
+    "Le Puy-en-Velay"
+   ],
+   "dests": [
+    "annecy",
+    "mont-blanc"
+   ]
+  },
+  {
+   "id": "paca",
+   "name": "Provence-Alpes-Côte d’Azur",
+   "short": "Provence",
+   "lon": 6.1,
+   "lat": 43.9,
+   "chapter": "provence",
+   "img": "lavande",
+   "intro": "Champs de lavande, villages perchés, calanques et Riviera : la Provence décline toutes les lumières du Sud.",
+   "monuments": [
+    "Palais des Papes à Avignon",
+    "Village de Gordes",
+    "Abbaye de Sénanque"
+   ],
+   "paysages": [
+    "Les champs de lavande du Luberon et de Valensole",
+    "Les gorges du Verdon",
+    "Les calanques de Marseille"
+   ],
+   "lieux": [
+    "Nice",
+    "Marseille",
+    "Moustiers-Sainte-Marie",
+    "Roussillon et ses ocres"
+   ],
+   "dests": [
+    "gordes",
+    "verdon"
+   ]
+  },
+  {
+   "id": "cor",
+   "name": "Corse",
+   "short": "Corse",
+   "lon": 9.05,
+   "lat": 42.15,
+   "illu": "corse",
+   "intro": "L’île de Beauté : une montagne dans la mer, ses citadelles génoises, ses calanques de granit rouge et ses villages accrochés aux crêtes.",
+   "monuments": [
+    "Ville haute de Bonifacio",
+    "Citadelle de Calvi",
+    "Tours génoises du littoral"
+   ],
+   "paysages": [
+    "Les calanques de Piana",
+    "Les aiguilles de Bavella",
+    "La réserve naturelle de Scandola"
+   ],
+   "lieux": [
+    "Ajaccio",
+    "Bonifacio",
+    "Corte",
+    "Porto-Vecchio"
+   ],
+   "dests": []
+  },
+  {
+   "id": "pdl",
+   "name": "Pays de la Loire",
+   "short": "Pays de la Loire",
+   "lon": -0.8,
+   "lat": 47.4,
+   "illu": "paysloire",
+   "intro": "La Loire s’y jette dans l’Atlantique : châteaux d’Anjou, abbaye royale, marais salants et côte vendéenne.",
+   "monuments": [
+    "Château des ducs de Bretagne à Nantes",
+    "Abbaye royale de Fontevraud",
+    "Château d’Angers et la tapisserie de l’Apocalypse"
+   ],
+   "paysages": [
+    "Les marais salants de Guérande",
+    "L’île de Noirmoutier",
+    "Les bords de Loire en Anjou"
+   ],
+   "lieux": [
+    "Nantes et les Machines de l’île",
+    "Saumur",
+    "La Cité Plantagenêt au Mans",
+    "Guérande"
+   ],
+   "dests": []
+  }
+ ]
+}

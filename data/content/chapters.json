@@ -1,0 +1,75 @@
+{
+ "version": 1,
+ "chapitres": [
+  {
+   "id": "paris",
+   "num": "I",
+   "region": "Île-de-France",
+   "title": "Paris",
+   "subtitle": "L’élégance en mouvement",
+   "text": "Au lever du soleil, la Seine s’embrase entre les façades haussmanniennes. La tour Eiffel, encore dans la brume, ouvre le voyage.",
+   "frames": [
+    1,
+    72
+   ],
+   "dest": "tour-eiffel",
+   "regionId": "idf"
+  },
+  {
+   "id": "loire",
+   "num": "II",
+   "region": "Centre-Val de Loire",
+   "title": "La Loire",
+   "subtitle": "L’histoire à ciel ouvert",
+   "text": "Jardins à la française, tours coiffées d’ardoise et forêt de cheminées : Chambord, rêve de pierre de François Ier.",
+   "frames": [
+    73,
+    144
+   ],
+   "dest": "chambord",
+   "regionId": "cvl"
+  },
+  {
+   "id": "normandie",
+   "num": "III",
+   "region": "Normandie",
+   "title": "Normandie",
+   "subtitle": "Entre terre et océan",
+   "text": "Les falaises de craie d’Étretat plongent dans la Manche, puis le Mont-Saint-Michel surgit au milieu de sa baie.",
+   "frames": [
+    145,
+    216
+   ],
+   "dest": "mont-saint-michel",
+   "regionId": "nor"
+  },
+  {
+   "id": "provence",
+   "num": "IV",
+   "region": "Provence-Alpes-Côte d’Azur",
+   "title": "Provence",
+   "subtitle": "La beauté à l’état pur",
+   "text": "Lavande du Luberon, pierres dorées de Gordes, ocres du Colorado provençal et eaux turquoise des gorges du Verdon.",
+   "frames": [
+    217,
+    288
+   ],
+   "dest": "gordes",
+   "regionId": "paca"
+  },
+  {
+   "id": "alpes",
+   "num": "V",
+   "region": "Auvergne-Rhône-Alpes",
+   "title": "Les Alpes",
+   "subtitle": "Tout en hauteur",
+   "text": "Le lac d’Annecy, la traversée des nuages, puis le toit de l’Europe occidentale : le massif du Mont-Blanc.",
+   "frames": [
+    289,
+    432
+   ],
+   "dest": "mont-blanc",
+   "regionId": "ara"
+  }
+ ]
+}
