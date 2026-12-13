@@ -26,9 +26,9 @@ def main(root, out, which='all'):
     os.makedirs(out, exist_ok=True); report = {}
     with H.server(root) as url, H.browser() as b:
         for tag in (['desktop', 'mobile'] if which == 'all' else [which]):
-            s = H.Site(b, url + 'index.html', tag).ready()
+            s = H.Site(b, url + 'index.html?debug=1', tag).ready()
             report[tag] = {'shots': scenario(s, out, tag), 'errors': list(s.errors)}; s.close()
-            r = H.Site(b, url + 'index.html', tag, reduced=True).ready()
+            r = H.Site(b, url + 'index.html?debug=1', tag, reduced=True).ready()
             r.eval("FI.goto('chapter:loire', true)"); r.settle(90); r.shot(os.path.join(out, f'{tag}_14_sans_animation.png'))
             report[tag]['shots'].append('14_sans_animation'); report[tag]['errors'] += r.errors; r.close()
     json.dump(report, open(os.path.join(out, 'rapport.json'), 'w'), indent=1, ensure_ascii=False)

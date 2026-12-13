@@ -74,5 +74,8 @@ async function boot() {
 }
 if (!window.WebGLRenderingContext) { $('#ld-err').style.display = 'block'; $('#ld-err').textContent = 'Votre navigateur ne prend pas en charge WebGL.'; }
 else boot();
-// accès de débogage (console) : FI.goto('chapter:alpes')
-window.FI = { camera, world: () => ctx.world, goto, scrollToY: (y) => scrollToY(y, true), state: S, layout: () => ctx.L, openFiche, openRegionPage, openDrawer };
+// accès de débogage (console) : FI.goto('chapter:alpes') — seulement avec ?debug=1 ou ?perf=1
+const params = new URLSearchParams(location.search);
+if (params.has('debug') || params.has('perf')) window.FI = { camera, world: () => ctx.world, goto, scrollToY: (y) => scrollToY(y, true), state: S, layout: () => ctx.L, openFiche, openRegionPage, openDrawer };
+// panneau de mesure pour les tests sur appareils réels (?perf=1, ?perf=1&auto=1) : chargé seulement à la demande
+if (params.has('perf')) import('./dev/perf.js').then(m => m.start());

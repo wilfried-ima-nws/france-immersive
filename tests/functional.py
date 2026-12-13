@@ -179,7 +179,7 @@ def main(root, out, which='all'):
     with H.server(root) as url, H.browser() as b:
         for size in (['desktop', 'mobile'] if which == 'all' else [which]):
             print(size, flush=True)
-            s = H.Site(b, url + 'index.html', size).ready()
+            s = H.Site(b, url + 'index.html?debug=1', size).ready()
             res[size] = suite(s, size)
             if size == 'desktop': res['contenus'] = content_dump(s)
             s.close()

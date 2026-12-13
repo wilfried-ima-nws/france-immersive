@@ -29,7 +29,7 @@ def measure(b, url, size):
 def main(root, out):
     res = {}
     with H.server(root, gzip=True) as url, H.browser() as b:
-        for size in ('desktop', 'mobile'): res[size] = measure(b, url + 'index.html', size)
+        for size in ('desktop', 'mobile'): res[size] = measure(b, url + 'index.html?debug=1', size)
     json.dump(res, open(out, 'w'), indent=1, ensure_ascii=False)
     for k, v in res.items():
         for m, d in v.items(): print(f"{k:8s} {m:18s} {d['octets']/1e6:6.2f} Mo  {d['requetes']:3d} requêtes")

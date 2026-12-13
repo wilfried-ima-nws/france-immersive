@@ -36,3 +36,10 @@
 - Résultat : 3,05 → 2,62 Mo avant la première image 3D (−14 %) ; fermeture de l'écran de chargement plus rapide de 0,3 à 0,5 s selon le profil.
 - Non fait, faute de pouvoir le mesurer sans carte graphique : allocations dans la boucle de rendu, libération mémoire des fiches. Reporté aux mesures sur appareils.
 - Tests : 42/42, 28 captures identiques.
+
+### Étape 6 — Outils de mesure (13 décembre 2026)
+
+- `js/dev/perf.js` : panneau de mesure chargé seulement avec `?perf=1` (aucun coût pour les visiteurs). `?perf=1&auto=1` joue seul un parcours de 95 s (accueil, voyage, film, carte, fiche, finale) puis affiche un résumé JSON à copier : images/s médianes et des 5 % les plus lentes par partie, appels de rendu, triangles, carte graphique, écran, temps et octets de chargement.
+- Le même panneau fonctionne sur v1.0 (copie d'aperçu de mesure) et sur B1, pour une comparaison à outil identique.
+- `window.FI` (accès de débogage) n'est plus exposé par défaut : seulement avec `?debug=1` ou `?perf=1`. Les tests utilisent `?debug=1`.
+- Tests : 42/42, 28 captures identiques.

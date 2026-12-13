@@ -23,7 +23,7 @@ Le monde 3D représente 2,27 Mo des octets initiaux : l'objectif de −20 % n'es
 | mobile / 4G | 3.8 s | 4.0 s | 3.9 s | 3.5 s | 3.5 s |
 | mobile / 3G rapide | 14.8 s | 15.1 s | 15.0 s | 14.6 s | 14.3 s |
 
-Le découpage en modules seul ralentissait le démarrage de 0,2 à 0,3 s (chaînes d'imports) : corrigé par A. B et C sont conservés car ils améliorent tous les profils, mobile compris, sans octet supplémentaire.
+Le découpage en modules seul ralentissait le démarrage de 0,2 à 0,3 s (chaînes d'imports) : corrigé par A. B et C sont conservés : ils n'ajoutent aucun octet et n'allongent aucun profil, mobile compris.
 
 ### Format binaire du monde 3D (étape 4) : non retenu
 
