@@ -50,3 +50,9 @@
 - `README.md` mis à jour ; ajout de `docs/ARCHITECTURE.md`, `docs/SOURCES.md` (registre des sources et licences), `docs/MESURES.md`.
 - Aperçus claude.ai pour comparer avant fusion : v1.0 avec panneau de mesure, et B1 (bibliothèques chargées depuis leurs CDN officiels, mêmes versions).
 - Constats pour B2, non corrigés en B1 (aucun changement visuel autorisé) : silhouettes des Alpes visibles derrière Paris, la Loire et la Normandie ; étiquette « Gordes et le Luberon » coupée sur la carte de localisation de la fiche.
+
+### Correction avant validation — erreurs de chargement des contenus (13 décembre 2026)
+
+- Si `chapters.json`, `regions.json` ou `destinations.json` ne se charge pas (coupure réseau, erreur HTTP, fichier illisible ou de structure inattendue), l'écran de chargement affiche « Les contenus du site n’ont pas pu être chargés. Vérifiez votre connexion, puis réessayez. » et un bouton « Réessayer ». Le site démarre normalement dès qu'un nouvel essai réussit, sans recharger la page. Avant : écran de chargement bloqué, sans message.
+- Rendu inchangé quand les fichiers se chargent : le message et le bouton sont masqués (28 captures identiques à v1.0).
+- Nouveau `tests/failures.py` : 11 scénarios (3 fichiers × coupure, HTTP 500, fichier illisible ; plus un cas mobile et un cas avec deux échecs successifs). Vérifié qu'il échoue sur la version précédente (d8cebd2).

@@ -84,6 +84,7 @@ main{position:relative;z-index:2}
 .ld .bar i{position:absolute;inset:0;background:var(--or);transform-origin:left;transform:scaleX(0);transition:transform .3s}
 .ld .meta{display:flex;justify-content:space-between;margin-top:1em;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(244,241,233,.55)}
 .ld .err{margin-top:1.5em;font-size:.85rem;color:#e7b9a2;display:none}
+.ld #ld-retry{margin-top:1.4em}.ld #ld-retry[hidden]{display:none}
 
 /* ------------------------------------------------ en-tête & menu */
 #top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:26px clamp(20px,4vw,56px);mix-blend-mode:normal;pointer-events:none}
@@ -349,6 +350,7 @@ body.reduced #veil{transition:opacity .4s!important}
     <div class="bar"><i></i></div>
     <div class="meta"><span id="ld-step">Préparation du voyage</span><span id="ld-pct">0 %</span></div>
     <p class="err" id="ld-err"></p>
+    <button class="btn" id="ld-retry" type="button" hidden>Réessayer</button>
   </div>
 </div>
 
