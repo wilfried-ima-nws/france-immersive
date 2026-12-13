@@ -1,5 +1,5 @@
 // Panneau de mesure de performance, pour les tests sur appareils réels.
-// Activé par ?perf=1 (et ?perf=1&auto=1 pour le parcours automatique). Absent sinon : aucun coût pour les visiteurs.
+// Activé par ?perf=1 ou #perf (et ?perf=1&auto=1 ou #perf-auto pour le parcours automatique). Absent sinon : aucun coût pour les visiteurs.
 // N'utilise que l'interface de débogage window.FI, ce qui permet de mesurer v1.0 et B1 avec le même outil.
 
 const q = new URLSearchParams(location.search);
@@ -80,7 +80,7 @@ export function start() {
     window.__FI_PERF = s;
   }
   // ------------------------------------------------ parcours automatique (≈ 95 s)
-  const auto = q.get('auto') === '1'; const AUTO_MS = 95000; let autoT0 = 0;
+  const auto = q.get('auto') === '1' || location.hash === '#perf-auto'; const AUTO_MS = 95000; let autoT0 = 0;
   if (auto) {
     const wait = setInterval(() => {
       if (!window.FI || !document.querySelector('#loader.done')) return; clearInterval(wait);

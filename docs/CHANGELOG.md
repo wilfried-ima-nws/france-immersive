@@ -43,3 +43,10 @@
 - Le même panneau fonctionne sur v1.0 (copie d'aperçu de mesure) et sur B1, pour une comparaison à outil identique.
 - `window.FI` (accès de débogage) n'est plus exposé par défaut : seulement avec `?debug=1` ou `?perf=1`. Les tests utilisent `?debug=1`.
 - Tests : 42/42, 28 captures identiques.
+- Complément : activation aussi par l'adresse `#perf`, `#perf-auto` et `#debug`, seule forme transmise par l'aperçu claude.ai.
+
+### Étape 7 — Documentation et demande de fusion (13 décembre 2026)
+
+- `README.md` mis à jour ; ajout de `docs/ARCHITECTURE.md`, `docs/SOURCES.md` (registre des sources et licences), `docs/MESURES.md`.
+- Aperçus claude.ai pour comparer avant fusion : v1.0 avec panneau de mesure, et B1 (bibliothèques chargées depuis leurs CDN officiels, mêmes versions).
+- Constats pour B2, non corrigés en B1 (aucun changement visuel autorisé) : silhouettes des Alpes visibles derrière Paris, la Loire et la Normandie ; étiquette « Gordes et le Luberon » coupée sur la carte de localisation de la fiche.
